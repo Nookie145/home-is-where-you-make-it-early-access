@@ -1,0 +1,20 @@
+Home Is Where You Make It, Early Access
+Made by Nookie, with GlizzyMaster as co-developer.
+
+Home Is Where You Make It uses the Unreal(R) Engine. Unreal(R) is a trademark or registered
+trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+See NOTICES.txt for notices that come with the engine.
+
+Motorcycle: "Yamaha XT 500" by rummsfeld
+  https://sketchfab.com/3d-models/c530d12cf32441c489033c9477dca8d5
+  Licence: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changed by us: repainted, new headlamp, silencer, bash plate, rack and bedroll, badges and
+  number plate removed, mesh reduced and split into parts.
+
+Released into the public domain by their makers (CC0), with our thanks:
+  People: MPFB / MakeHuman community assets
+  Motions: Universal Animation Library 1 and 2 by Quaternius
+  Pistol: CreativeTrio       Rifle: Quaternius
+  Gun sounds: The Free Firearm Sound Library
+  Motorcycle engine sounds: "Single Cylinder Motorcycle" by richwise
