@@ -9,7 +9,7 @@ A serious, illustrated survival game about making a home on the road in rural No
 | System | Status |
 |---|---|
 | Linux | 0.2.0, tested on one PC with a Radeon RX 6700 XT |
-| Windows | 0.2.0 is being built, not available yet |
+| Windows | 0.2.0, opened and joined a game on a PC with a GeForce RTX 5070 Ti |
 
 ## What you can do today
 
@@ -21,6 +21,10 @@ A serious, illustrated survival game about making a home on the road in rural No
 - Find gun parts and fit them. Each one changes how the gun handles.
 - Look after yourself: wounds bleed, hurt arms and legs slow you down, and you get hungry. Food and medical kits are in the farmhouse and the barn, and a kit helps up a teammate who is down.
 - Play together in a private game. The host can let players hurt each other, which is off at the start.
+
+## Start on Windows
+
+Download the `.zip`, unpack it and open `play.bat`. Windows may warn that the publisher is unknown, because the game is not signed.
 
 ## Start on Linux
 
@@ -38,14 +42,15 @@ You need a desktop PC with a modern graphics card, a Vulkan driver and about 3 G
 
 1. Everyone installs [Tailscale](https://tailscale.com) and signs in.
 2. The host shares their computer with each friend in Tailscale, and the friend accepts.
-3. The host starts `./host.sh` and sends friends the address it prints. Send it privately, never in public.
-4. Friends start `./join.sh ADDRESS`.
+3. The host starts `host.bat` on Windows or `./host.sh` on Linux, and sends friends the address it prints. Send it privately, never in public.
+4. Friends open `join.bat` on Windows and type the address, or start `./join.sh ADDRESS` on Linux.
 
-Everyone needs the same version: 0.1.0 and 0.2.0 cannot play together. Friends can join a game that is already under way. This version has not been tested between two separate PCs yet.
+Everyone needs the same version: 0.1.0 and 0.2.0 cannot play together. Friends can join a game that is already under way. A Windows PC has joined a Linux host this way. Hosting on Windows has not been tested yet.
 
 ## Known limits
 
 - Progress is not saved. Every start is a new game, with new weather.
+- The game goes silent while its window is not the active one. Click the game to bring the sound back.
 - There is no flashlight yet, and a rainy night is very dark.
 - Rain and storms make the game run slower.
 - Damage, healing, hunger and weather numbers are first tries and will change.
