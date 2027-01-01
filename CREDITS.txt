@@ -12,9 +12,17 @@ Motorcycle: "Yamaha XT 500" by rummsfeld
   Changed by us: repainted, new headlamp, silencer, bash plate, rack and bedroll, badges and
   number plate removed, mesh reduced and split into parts.
 
+Getting on and off the motorcycle: Motorcycle Interaction Animset FREE by SpectraMotions,
+  used under the Fab Standard License and fitted to our people.
+
 Released into the public domain by their makers (CC0), with our thanks:
   People: MPFB / MakeHuman community assets
   Motions: Universal Animation Library 1 and 2 by Quaternius
   Pistol: CreativeTrio       Rifle: Quaternius
   Gun sounds: The Free Firearm Sound Library
   Motorcycle engine sounds: "Single Cylinder Motorcycle" by richwise
+  Motorcycle tire sounds: Marschal, jodybruchon and EminYILDIRIM on Freesound
+  Infected sounds: Diramus, Vaporpup, indieground and Wakerone on Freesound
+  Footsteps: Fission9, Adielees9, DDT197, florianreichelt, Vladislav_Sazonov and
+    innov8_Music on Freesound
+  Gate and case sounds: DistinctlyAverage, biphelps, Nox_Sound and toefur on Freesound

@@ -8,8 +8,8 @@ A serious, illustrated survival game about making a home on the road in rural No
 
 | System | Status |
 |---|---|
-| Linux | 0.1.0, tested on one PC with a Radeon RX 6700 XT |
-| Windows | Not available yet |
+| Linux | 0.2.0, tested on one PC with a Radeon RX 6700 XT |
+| Windows | 0.2.0 is being built, not available yet |
 
 ## What you can do today
 
@@ -17,6 +17,9 @@ A serious, illustrated survival game about making a home on the road in rural No
 - Drive the old school bus while friends move about inside.
 - Ride the two dual sport bikes up the trail, open the gates and bring back the red case.
 - Take a pistol and a rifle from the crate at the trail barn and deal with the infected.
+- Live through rain, clear spells, dusk and very dark nights. A day lasts 24 real minutes, and everybody in a game has the same weather and the same hour.
+- Find gun parts and fit them. Each one changes how the gun handles.
+- Look after yourself: wounds bleed, hurt arms and legs slow you down, and you get hungry. Food and medical kits are in the farmhouse and the barn, and a kit helps up a teammate who is down.
 - Play together in a private game. The host can let players hurt each other, which is off at the start.
 
 ## Start on Linux
@@ -24,8 +27,8 @@ A serious, illustrated survival game about making a home on the road in rural No
 Download the `.tar.zst` file, then in its folder:
 
 ```
-tar -xf HomeIsWhereYouMakeIt-0.1.0-linux.tar.zst
-cd HomeIsWhereYouMakeIt-0.1.0-linux
+tar -xf HomeIsWhereYouMakeIt-0.2.0-linux.tar.zst
+cd HomeIsWhereYouMakeIt-0.2.0-linux
 ./play.sh
 ```
 
@@ -38,13 +41,15 @@ You need a desktop PC with a modern graphics card, a Vulkan driver and about 3 G
 3. The host starts `./host.sh` and sends friends the address it prints. Send it privately, never in public.
 4. Friends start `./join.sh ADDRESS`.
 
-Everyone needs the same version. Join at the start: joining a game that is already under way has not been tested. Neither has this version between two separate PCs.
+Everyone needs the same version: 0.1.0 and 0.2.0 cannot play together. Friends can join a game that is already under way. This version has not been tested between two separate PCs yet.
 
 ## Known limits
 
-- Progress is not saved. Every start is a new game.
-- Only the guns and the dual sport bikes have sound so far.
-- Getting on and off the bike still looks unnatural. New animation is planned.
+- Progress is not saved. Every start is a new game, with new weather.
+- There is no flashlight yet, and a rainy night is very dark.
+- Rain and storms make the game run slower.
+- Damage, healing, hunger and weather numbers are first tries and will change.
+- Much is still silent: rain, thunder and the school bus have no sound yet.
 - The gates on the trail can be ridden around, and the bus cannot climb the trail's hill.
 - The first start can stutter while the graphics card prepares its shaders.
 
