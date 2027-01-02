@@ -8,8 +8,8 @@ A serious, illustrated survival game about making a home on the road in rural No
 
 | System | Status |
 |---|---|
-| Linux | 0.2.0, tested on one PC with a Radeon RX 6700 XT |
-| Windows | 0.2.0, opened and joined a game on a PC with a GeForce RTX 5070 Ti |
+| Linux | 0.2.1, tested on one PC with a Radeon RX 6700 XT, and hosted a Windows guest over Tailscale |
+| Windows | 0.2.1, opened on Windows 11 with a GeForce RTX 5070 Ti, and joined a Linux host over Tailscale |
 
 ## What you can do today
 
@@ -31,8 +31,8 @@ Download the `.zip`, unpack it and open `play.bat`. Windows may warn that the pu
 Download the `.tar.zst` file, then in its folder:
 
 ```
-tar -xf HomeIsWhereYouMakeIt-0.2.0-linux.tar.zst
-cd HomeIsWhereYouMakeIt-0.2.0-linux
+tar -xf HomeIsWhereYouMakeIt-0.2.1-linux.tar.zst
+cd HomeIsWhereYouMakeIt-0.2.1-linux
 ./play.sh
 ```
 
@@ -42,15 +42,14 @@ You need a desktop PC with a modern graphics card, a Vulkan driver and about 3 G
 
 1. Everyone installs [Tailscale](https://tailscale.com) and signs in.
 2. The host shares their computer with each friend in Tailscale, and the friend accepts.
-3. The host starts `host.bat` on Windows or `./host.sh` on Linux, and sends friends the address it prints. Send it privately, never in public.
-4. Friends open `join.bat` on Windows and type the address, or start `./join.sh ADDRESS` on Linux.
+3. The host starts `host.bat` on Windows or `./host.sh` on Linux.
+4. Friends open `join.bat` on Windows or `./join.sh` on Linux. It finds the host by itself on your Tailscale network, and waits if nobody is hosting yet. If two friends host at once, pass the host's Tailscale address (`./join.sh ADDRESS` or `join.bat ADDRESS`).
 
-Everyone needs the same version: 0.1.0 and 0.2.0 cannot play together. Friends can join a game that is already under way. A Windows PC has joined a Linux host this way. Hosting on Windows has not been tested yet.
+Everyone needs the same version: 0.2.0 and 0.2.1 cannot play together. Friends can join a game that is already under way. A Windows PC has joined a Linux host this way. Joining without an address on Windows and hosting on Windows have not been tested yet.
 
 ## Known limits
 
 - Progress is not saved. Every start is a new game, with new weather.
-- The game goes silent while its window is not the active one. Click the game to bring the sound back.
 - There is no flashlight yet, and a rainy night is very dark.
 - Rain and storms make the game run slower.
 - Damage, healing, hunger and weather numbers are first tries and will change.
